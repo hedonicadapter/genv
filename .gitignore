@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Package artifacts
+*.tgz
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Test output
+coverage/
+
+# OS noise
+.DS_Store
+
+# Local shell/env tooling
+.direnv/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

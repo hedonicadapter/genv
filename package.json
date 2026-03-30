@@ -1,0 +1,45 @@
+{
+  "name": "genv",
+  "version": "0.1.0",
+  "description": "CLI to scan your project for env variable usage and generate .env template files",
+  "type": "module",
+  "bin": {
+    "genv": "bin/genv.js"
+  },
+  "main": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm test && npm run pack:check"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "cli",
+    "template",
+    "environment"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hedonicadapter/genv.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hedonicadapter/genv/issues"
+  },
+  "homepage": "https://github.com/hedonicadapter/genv#readme",
+  "dependencies": {
+    "glob": "^13.0.6"
+  }
+}

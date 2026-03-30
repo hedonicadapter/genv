@@ -1,0 +1,2 @@
+This file intentionally marks the test fixture area.
+Create fixture files here if snapshot-style tests are added later.
